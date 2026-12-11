@@ -1317,6 +1317,31 @@ td:last-child {
 .status-note p {
   margin:10px 0 0
 }
+.research-stages {
+  list-style:none;
+  padding:0;
+  margin:36px 0
+}
+.research-stages>li {
+  border-top:1px solid var(--rule);
+  padding:26px 0
+}
+.research-stages>li+li {
+  margin-top:0
+}
+.research-stages .eyebrow {
+  color:var(--rust);
+  margin-bottom:12px
+}
+.research-stages h3 {
+  margin-top:0
+}
+.research-stages .research-evidence {
+  border-left:2px solid var(--rust);
+  padding-left:18px;
+  font-size:16px;
+  line-height:1.6
+}
 .about-intro {
   display:grid;
   grid-template-columns:1.4fr 1fr;

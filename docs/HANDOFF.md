@@ -14,6 +14,8 @@ Edit its Markdown file in `src/content/projects/`. The shared case-study layout 
 
 Source changes can affect the research article and homepage summaries too. Update all relevant descriptions together. Do not turn planned run counts into completion claims or add performance graphs without validated public results.
 
+The December 2026 research snapshot is recorded in `src/data/research.ts`; `ResearchStages.astro` renders its three analysis stages. Update the pinned revision, review date, source links, research article, case-study frontmatter/body, homepage feature, and shared experience bullets together. Check the repository's current commit and analysis directories as well as its README, which can describe an earlier phase. Keep original evaluation, Stage 2 passes, reported pilot coverage, and planned Hessian probes distinct. See the research-update section in `SOURCES.md` for the evidence behind the current text.
+
 ## Update the resume
 
 Edit `src/data/profile.ts` for education, teaching, research, skills, and coursework shared across pages. Edit `src/pages/resume.astro` for project bullets and resume-specific detail. The timeline is in `profile.ts`.

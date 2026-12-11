@@ -1,0 +1,15 @@
+---
+import { researchStages, researchSource } from '../data/research';
+---
+<ol class="research-stages">
+  {researchStages.map(stage => (
+    <li>
+      <p class="eyebrow">Stage {stage.number} / {stage.question}</p>
+      <h3>{stage.title}</h3>
+      <p>{stage.method}</p>
+      <p>{stage.distinction}</p>
+      <p class="research-evidence"><strong>Evidence boundary.</strong> {stage.evidence}</p>
+      <a class="text-link" href={researchSource(stage.path)}>Read Stage {stage.number} documentation ↗</a>
+    </li>
+  ))}
+</ol>

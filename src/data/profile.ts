@@ -12,7 +12,7 @@ export const experience = [
   { title: 'Graduate Researcher', organization: 'Oregon State University', period: 'January 2026–present', points: [
     'Investigating training-time Gaussian weight perturbation in convolutional neural networks.',
     'Developing reproducible PyTorch and TorchVision experiment infrastructure for CIFAR datasets and Slurm/HPC workflows.',
-    'Separating clean classification evaluation from independently measured fixed-network weight robustness. Research computation awaits runtime verification.',
+    'Extending weight-noise research into loss geometry, layer sensitivity, and noise-weighted Hessian analysis, with checkpoint provenance and distinct uncertainty measures.',
   ] },
   { title: 'Graduate Teaching Assistant', organization: 'Oregon State University', period: 'January 2026–present', points: [
     'Supporting 400+ students in Open Source Software and Usability Engineering.',
