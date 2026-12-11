@@ -1,5 +1,11 @@
 # Implementation validation
 
+## Research update · December 10, 2026
+
+Research content now reflects `alpha-sweep-training` commit `a37ecee2ef41629e7a9adb14fcebd3b81433053b` (November 30), including all three analysis stages, corrected MobileNet provenance, reported pilot coverage, and the planned full grid. The update is based on public documentation rather than executed research code or supplied scientific artifacts; see `SOURCES.md`.
+
+Local checks: all eight mathematical tests and the publication guard pass; `git diff --check` passes. The reviewed PDF, dependency lockfile, perturbation implementation, and deployment/check workflows are unchanged. The running environment denies access to `registry.npmjs.org`; offline installation has no cached packages. Consequently local `npm run verify` stops at `astro check` because Astro is unavailable. A fresh build, generated-site checks, dependency audit, and browser checks must pass in pull-request CI before merging. The older validation record below applies to the original implementation, not this content update.
+
 Verified October 22, 2026 (Pacific time). Production publication is pending review/merge and GitHub Pages configuration.
 
 ## Build and automated checks
